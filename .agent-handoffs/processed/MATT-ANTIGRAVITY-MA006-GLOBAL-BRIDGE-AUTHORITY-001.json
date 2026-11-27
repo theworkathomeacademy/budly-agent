@@ -1,0 +1,14 @@
+{
+  "handoff_id": "MATT-ANTIGRAVITY-MA006-GLOBAL-BRIDGE-AUTHORITY-001",
+  "processed": true,
+  "source": "supabase",
+  "supabase_id": "e4911ad3-8d52-4216-8965-5d2946c60886",
+  "from_agent": "MATT-006",
+  "from_agent_instance": "MATT-006-BRIDGE-GOVERNANCE",
+  "return_to_agent": "MATT-006",
+  "return_agent_instance": "MATT-006-BRIDGE-GOVERNANCE",
+  "received_commit": "89b8e58784d97fa7ba3124a5edb1b7a4cfa42f83",
+  "return_commit": "2db4e9b3da2be9f8a79f416f5f51079c6cc240fe",
+  "completed_at": "2026-11-27T21:50:39.431528+00:00",
+  "result": "BLOCKED"
+}
