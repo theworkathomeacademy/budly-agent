@@ -1,0 +1,13 @@
+{
+  "handoff_id": "TEST-NOTIF-SYNTHETIC-1795816138-005",
+  "processed": true,
+  "source": "supabase",
+  "supabase_id": "cb27449e-09a0-4ec7-9f55-c50251976313",
+  "from_agent": "MATT-006",
+  "return_to_agent": "MATT-006",
+  "received_commit": "N/A",
+  "return_commit": "356dc739a827868a99461b771302ab3b5be42fd8",
+  "completed_at": "2026-11-27T22:04:36.957444+00:00",
+  "result": "BLOCKED",
+  "reconciled": true
+}
