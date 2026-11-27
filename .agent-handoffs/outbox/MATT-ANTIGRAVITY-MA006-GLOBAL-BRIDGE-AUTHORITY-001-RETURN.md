@@ -1,0 +1,54 @@
+HANDOFF_ID: MATT-ANTIGRAVITY-MA006-GLOBAL-BRIDGE-AUTHORITY-001
+PROJECT_EXECUTION_ID: proj_exec_b93044fc7c6e
+EXECUTOR: ANTIGRAVITY
+ANTIGRAVITY_CONVERSATION_ID: adcab776-9fb5-4083-8106-47b4d564e806
+EXECUTION_MODE: PROJECT_WORKSPACE
+PROJECT_FOLDER_REQUESTED: NAS
+PROJECT_FOLDER_RESOLVED: C:\Users\19196\My Drive\NAS
+PROJECT_AREA_REQUESTED: Matt Antigravity Bridge Setup
+PROJECT_AREA_RESOLVED: Matt Antigravity Bridge Setup
+PROJECT_CONTEXT_VALIDATED: YES
+PROJECT_EXECUTION_STARTED_AT: 2026-11-27T21:40:37.117488+00:00
+PROJECT_EXECUTION_COMPLETED_AT: 2026-11-27T21:50:39.431528+00:00
+ANTIGRAVITY_EXIT_CODE: 1
+ANTIGRAVITY_STATUS: TIMEOUT
+FILES_INSPECTED: []
+FILES_CHANGED: []
+FILES_CREATED: []
+FILES_DELETED: []
+COMMANDS_RUN: []
+TESTS_RUN: []
+TEST_RESULTS: N/A
+FINAL_AGENT_RESPONSE:
+{
+  "status": "TIMEOUT",
+  "conversation_id": "adcab776-9fb5-4083-8106-47b4d564e806",
+  "project_id": "04a4455f-3f52-42c6-9475-d10fbe64039a",
+  "project_folder": "NAS",
+  "terminal_status": "TIMEOUT",
+  "started_at": "2026-11-27T21:40:37Z",
+  "completed_at": "2026-11-27T21:50:39Z",
+  "duration_seconds": 601.91,
+  "steps_count": 204,
+  "files_inspected": [],
+  "files_changed": [],
+  "files_created": [],
+  "files_deleted": [],
+  "commands_run": [],
+  "final_response": "",
+  "exit_code": 124
+}
+
+PRODUCTION_CHANGED: NO
+BLOCKERS: Terminal status: TIMEOUT
+PROJECT_EXECUTION_COMPLETE: FALSE
+RETURN_STATUS: BLOCKED
+
+## EXECUTION EVIDENCE
+- Handoff Queue ID: e4911ad3-8d52-4216-8965-5d2946c60886
+- Originating Identity: MATT-006 / MATT-006-BRIDGE-GOVERNANCE
+- Return Destination: MATT-006 / MATT-006-BRIDGE-GOVERNANCE
+- Received Commit: 89b8e58784d97fa7ba3124a5edb1b7a4cfa42f83
+- Started At: 2026-11-27T21:40:36.554055+00:00
+- Completed At: 2026-11-27T21:50:39.431528+00:00
+- Execution Notes: Real Antigravity project workspace execution
