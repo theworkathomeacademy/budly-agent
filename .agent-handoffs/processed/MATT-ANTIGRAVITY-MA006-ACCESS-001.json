@@ -1,0 +1,14 @@
+{
+  "handoff_id": "MATT-ANTIGRAVITY-MA006-ACCESS-001",
+  "processed": true,
+  "source": "supabase",
+  "supabase_id": "1b172a21-07fb-4cd6-b288-a63160c020d8",
+  "from_agent": "MATT-006",
+  "from_agent_instance": "MATT-006-BRIDGE-GOVERNANCE",
+  "return_to_agent": "MATT-006",
+  "return_agent_instance": "MATT-006-BRIDGE-GOVERNANCE",
+  "received_commit": "f73e119e823dab4efc4180274f483aea983715e1",
+  "return_commit": "9a7edb328a04baf43a7991fe114ab5a36046e62e",
+  "completed_at": "2026-11-27T22:08:53.505403+00:00",
+  "result": "RETURNED_TO_MATT"
+}
