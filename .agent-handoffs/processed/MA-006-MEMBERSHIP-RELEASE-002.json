@@ -1,0 +1,14 @@
+{
+  "handoff_id": "MA-006-MEMBERSHIP-RELEASE-002",
+  "processed": true,
+  "source": "supabase",
+  "supabase_id": "57e44597-3769-4c4c-ac0a-b36d4063ac70",
+  "from_agent": "MA-006",
+  "from_agent_instance": "MA-006-BUDLY-BROS-ENGINEERING",
+  "return_to_agent": "MA-006",
+  "return_agent_instance": "MA-006-BUDLY-BROS-ENGINEERING",
+  "received_commit": "04625a44fffc4167c47185e0bd3ecf405eb18ffe",
+  "return_commit": "b7f1a9c26a94066a88e5ca1fc51f7344044fd1f7",
+  "completed_at": "2026-12-07T23:07:56.953460+00:00",
+  "result": "RETURNED_TO_AGENT"
+}
