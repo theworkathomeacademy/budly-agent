@@ -1,0 +1,14 @@
+{
+  "handoff_id": "ADVENTURES-ANTIGRAVITY-001",
+  "processed": true,
+  "source": "supabase",
+  "supabase_id": "4e44aad8-a765-434f-97df-80ac82f81fa5",
+  "from_agent": "MA-006",
+  "from_agent_instance": "MA-006-BUDLY-BROS-ENGINEERING",
+  "return_to_agent": "MA-006",
+  "return_agent_instance": "MA-006-BUDLY-BROS-ENGINEERING",
+  "received_commit": "132cd8dacf64c0a0a67b9607dfe42bdb32245ffb",
+  "return_commit": "e713fd3a4a259c940a83cfc76f946ff8c2b8805b",
+  "completed_at": "2026-12-09T22:37:45.445927+00:00",
+  "result": "RETURNED_TO_AGENT"
+}
