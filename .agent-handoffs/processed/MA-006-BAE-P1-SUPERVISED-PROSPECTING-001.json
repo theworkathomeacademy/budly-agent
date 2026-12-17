@@ -1,0 +1,14 @@
+{
+  "handoff_id": "MA-006-BAE-P1-SUPERVISED-PROSPECTING-001",
+  "processed": true,
+  "source": "supabase",
+  "supabase_id": "7e8795d5-a5be-4b13-a655-b095e929c35d",
+  "from_agent": "MA-006",
+  "from_agent_instance": "MA-006-BUDLY-BROS-ENGINEERING",
+  "return_to_agent": "MA-006",
+  "return_agent_instance": "MA-006-BUDLY-BROS-ENGINEERING",
+  "received_commit": "dff9886e2c55bf67496d033d3ce7b919e92b1340",
+  "return_commit": "25b95fa0ac7bd1e0ecca95a5eecc2f24fff0c377",
+  "completed_at": "2026-12-17T02:16:35.134880+00:00",
+  "result": "RETURNED_TO_AGENT"
+}
